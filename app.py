@@ -169,7 +169,7 @@ st.html("""
 
 @st.cache_resource
 def load_model():
-    return joblib.load("bank_subscription_model.joblib")
+    return joblib.load("models/bank_subscription_model.joblib")
 
 
 try:

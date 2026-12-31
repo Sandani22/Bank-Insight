@@ -140,20 +140,28 @@ python -m streamlit run app.py
 
 ## 11. Project Structure
 
-```text
 Bank-Insight/
 │
+├── data/
+│   └── bank-additional-full.csv
+│
+├── models/
+│   └── bank_subscription_model.joblib
+│
+├── notebooks/
+│   ├── model_training.ipynb
+│   └── survey_analysis.ipynb
+│
+├── results/
+│   └── survey_eda_charts/
+│       ├── 01_age_distribution.png
+│       ├── 02_employment_distribution.png
+│       └── ... (other EDA charts and summary files)
+│
 ├── app.py
-├── bank-additional-full.csv
-├── bank_subscription_model.joblib
-├── model_training.ipynb
-├── survey_analysis.ipynb
-├── survey_analysis.py
 ├── requirements.txt
 ├── README.md
-├── .gitignore
-└── survey_eda_charts/
-```
+└── .gitignore
 
 ## 12. Limitations
 
