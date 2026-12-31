@@ -1,0 +1,13 @@
+
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.ipynb_checkpoints/
+.env
+.streamlit/secrets.toml
+.DS_Store
+Thumbs.db
+*.log
+bank_insight_survey.csv
+bank_insight_survey_cleaned.csv
