@@ -112,6 +112,14 @@ The application allows users to:
 - Generate a model subscription score.
 - View the prediction result.
 
+## Application Preview
+
+The following screenshots demonstrate the Bank Insight prediction interface and its subscription prediction functionality.
+
+![Bank Insight Prediction Interface - View 1](screenshots/bank-insight-app1.png)
+
+![Bank Insight Prediction Interface - View 2](screenshots/bank-insight-app2.png)
+
 ### Run the application locally
 
 Install the required dependencies:
